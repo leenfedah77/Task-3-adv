@@ -1,0 +1,106 @@
+
+.gallery-container {
+  width: 90%;
+  margin: auto;
+  text-align: center;
+}
+.gall-header .gall-label {
+  display: inline-block;
+  padding: 5px 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 12px;
+  margin-bottom: 10px;
+}
+
+.gall-header h2 {
+  font-size: 32px;
+  margin-bottom: 15px;
+  font-weight: bold;
+}
+
+.gall-description {
+  font-size: 16px;
+  color: #555;
+  max-width: 800px;
+  margin: 0 auto 40px auto;
+}
+.filter-buttons {
+  margin-bottom: 15px;
+}
+
+.filter-buttons button {
+  margin: 0 5px;
+  padding: 5px 12px;
+  border: 1px solid #ccc;
+  background-color: #fff;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+.filter-buttons button.active {
+  background-color: #ff6b6b;
+  color: #fff;
+}
+
+
+.slider-wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: -50px;
+}
+
+.slider {
+  display: flex;
+  overflow: hidden;
+  gap: 10px;
+  width: 100%;
+  
+}
+
+
+
+
+.slider img {
+  width: calc(25% - 10px);
+  height: 150px;
+  object-fit: cover;
+  border-radius: 8px;
+ margin-top: 10px;
+ 
+  
+}
+
+.arrow {
+  background: none;
+  border: none;
+  font-size: 1.5rem;
+  cursor: pointer;
+}
+
+.section-info {
+  margin-top: 10px;
+  text-align: left;
+  width: 1596;
+height: 381;
+gap: 40px;
+opacity: 1;
+padding-top: 200px;
+padding-right: 50px;
+padding-bottom: 50px;
+padding-left: 50px;
+border-radius: 12px;
+border-width: 2px;
+border: 2px solid black;
+box-shadow:  0px 4px 4px 4px black;
+
+}
+
+
+@media (max-width: 600px) {
+  .slider img {
+    width: 100%;
+  }
+}

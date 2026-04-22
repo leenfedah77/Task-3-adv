@@ -1,0 +1,85 @@
+.pages-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 60px 20px;
+    text-align: center;
+   
+  }
+  .pages-container button{
+    height: 123px;
+    height:40px;
+  }
+  
+  
+  .pages-container h2 {
+    font-size: 32px;
+    margin: 15px 0;
+  }
+  
+  .desc {
+    max-width: 600px;
+    margin: 0 auto 40px;
+    color: #777;
+  }
+  
+  .badge {
+    border: 1px solid #ccc;
+    padding: 6px 14px;
+    border-radius: 20px;
+    background: white;
+  }
+  
+  
+  .flex-container {
+    display: flex;
+    flex-wrap: wrap;        
+    gap: 25px;
+    justify-content: center;
+  }
+  
+  
+  .LF2-cards {
+
+     
+    flex: 0 0 calc(50% - 80px); 
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    border: 2px solid #090909;
+    box-shadow: 0 10px 0 #00000010;
+    text-align: center;
+    transition: 0.3s;
+  }
+  
+  .LF2-cards:hover {
+    transform: translateY(-5px);
+  }
+  
+  
+  .LF2-cards p {
+    color: #666;
+    margin: 15px 0;
+  }
+  
+ 
+  .button-navig {
+    margin-top: 20px;
+    padding: 10px 20px;
+    border-radius: 10px;
+    border: none;
+    background: #f3e8ff;
+    cursor: pointer;
+    width: 450px;
+    height: 43px;
+  }
+  
+  
+  @media (max-width: 768px) {
+    .LF2-scard {
+      flex: 0 0 100%;
+    }
+  }
+
+
+           
+   

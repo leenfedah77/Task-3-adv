@@ -1,0 +1,31 @@
+.filter{
+    width:765px;
+    height: 141px;
+    padding: 24px 50px 24px 50px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    border-radius: 12px;
+    box-shadow: 4px 4px 0px rgb(249, 160, 100);
+    border:  solid 2px
+    
+}
+.Hero-cards{
+    width: 213px;
+    height: 93px;
+}
+.Hero-cards img{
+    margin: 0;
+}
+.Hero-cards desc{
+    margin: 5px 0 0;
+} 
+@media(max-width:768px){
+   .filter{ flex-direction: column;
+    width:335px;
+    height: 385px;
+}
+}
+
+
+    

@@ -1,0 +1,85 @@
+.mission-vision-section {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 50px 20px;
+    text-align: center;
+  }
+  
+  .section-header .section-label {
+    display: inline-block;
+    padding: 5px 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 12px;
+    margin-bottom: 10px;
+  }
+  
+  .section-header h2 {
+    font-size: 32px;
+    margin-bottom: 15px;
+    font-weight: bold;
+  }
+  
+  .section-description {
+    font-size: 16px;
+    color: #555;
+    max-width: 800px;
+    margin: 0 auto 40px auto;
+  }
+  
+  .cards-container {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    flex-wrap: wrap; 
+  }
+  
+  .card {
+    flex: 1 1 400px;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    padding: 25px;
+    box-shadow: 0 4px 4px black;
+    background-color: #fff;
+    text-align: left;
+    min-width: 280px;
+    max-width: 500px;
+  }
+  .mission{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+  }
+  
+  .card-icon {
+    font-size: 32px;
+    margin-bottom: 15px;
+    display: inline-block;
+    padding: 10px;
+    background-color: #f0f0f0;
+    border-radius: 8px;
+  }
+  
+  .card-title {
+    font-weight: bold;
+    font-size: 30px;
+    margin-bottom: 10px;
+  }
+  
+  .card-description {
+    font-size: 14px;
+    color: #555;
+  }
+  
+  
+  @media (max-width: 768px) {
+    .cards-container {
+      flex-direction: column;
+      align-items: center;
+    }
+  
+    .card {
+      max-width: 90%;
+    }
+  }

@@ -1,0 +1,94 @@
+.benfits{
+    max-width: 1592px;
+    margin: 0 auto;
+    text-align: center;
+    margin: 60px 50px;
+}
+.LF-p{
+    max-width: 1200px;
+    text-align: center;
+    padding: 60px 20px;
+   
+}
+.LF-cards:hover {
+    transform: translateY(-5px);
+  }
+
+.button2{
+    width: 287px;
+    height: 47px;
+    border-radius:8px ;
+    border: 2px;
+    padding: 10px 20px 10px 20px;
+    gap: 10px;
+    text-align: center;
+}
+.LF-filter{
+   display: flex;
+    gap: 20px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+.LF-cards{
+    
+    border: 2px solid black;
+    flex: 1 1 300px; /* العرض المرن للكروت */
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 0px 4px 4px 4px  rgba(6, 6, 6, 0.1);
+    background-color: #fff;
+    text-align: left;
+    min-width: 358px;
+    max-width: 505px;
+    height: 402px;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 20px;
+    
+    
+}
+.LF-img{
+    font-size: 24px;
+    margin-bottom: 10px;
+    display: inline-block;
+    padding: 8px;
+    background-color: #f8d7da;
+    border-radius: 8px;
+    position: absolute;
+    top: -25px;
+  left: 10px;
+  object-fit: cover;
+   
+}
+.location3{
+    margin-top:50px ;
+    margin-bottom:50px ;
+    margin-left:50px ;
+    margin-right:50px ;
+    }
+    .location3 h2 {
+        font-weight: bold;
+        margin-bottom: 10px;
+        
+      }
+      
+      .location3 p {
+        font-size: 14px;
+        color: #555;
+      }
+      
+/* Responsive */
+@media (max-width: 768px) {
+    .LF-filter {
+      flex-direction: column;
+      align-items: center;
+    }
+  
+    .LF-cards {
+      max-width: 358px;
+    }
+    
+  }
